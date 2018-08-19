@@ -1,3 +1,4 @@
+## Description
 Returns the number of characters in the given string. A newline is **not** included.
 
 ## Usage
