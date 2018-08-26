@@ -2,7 +2,7 @@
 Returns the number of characters in the given string. A newline is **not** included.
 
 ## Usage
- _length \<string\>
+_length \<string\>
 
 ## Examples
 
