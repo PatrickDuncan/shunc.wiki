@@ -1,5 +1,5 @@
 ## Description
-Converts all characters to lowercase. A newline is **not** included.
+Converts all characters to lowercase. A newline is *not* included.
 
 ## Usage
 _downcase \<string\>
