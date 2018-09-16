@@ -6,3 +6,4 @@
   * [Trim](https://github.com/PatrickDuncan/shunc/wiki/Trim)
   * [Upcase](https://github.com/PatrickDuncan/shunc/wiki/Upcase)
   * [Downcase](https://github.com/PatrickDuncan/shunc/wiki/Downcase)
+  * [Substring](https://github.com/PatrickDuncan/shunc/wiki/Substring)
