@@ -1,5 +1,5 @@
 ## Description
-Returns a string that is a repetition of another string. A newline is **not** included.
+Returns a string that is a repetition of another string. A newline is *not* included.
 
 ## Usage
 _repeat \<string\> \<number\>
