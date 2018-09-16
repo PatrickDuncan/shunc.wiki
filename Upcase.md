@@ -1,5 +1,5 @@
 ## Description
-Converts all characters to uppercase. A newline is **not** included.
+Converts all characters to uppercase. A newline is *not* included.
 
 ## Usage
 _upcase \<string\>
